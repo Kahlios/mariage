@@ -1,0 +1,1 @@
+export { weddingTheme } from './weddingTheme'
